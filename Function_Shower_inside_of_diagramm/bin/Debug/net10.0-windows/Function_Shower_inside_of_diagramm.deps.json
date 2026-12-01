@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Function_Shower_inside_of_diagramm/1.1.0": {
+        "runtime": {
+          "Function_Shower_inside_of_diagramm.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Function_Shower_inside_of_diagramm/1.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

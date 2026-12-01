@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Symbol fuer EXE, Fenster, Verknuepfungen und Taskleiste -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyTitle>Funktionen zeichnen</AssemblyTitle>
+    <Description>Funktionsplotter fuer Wurzeln, Potenzen, Winkelfunktionen und mehr</Description>
+  </PropertyGroup>
+
+  <!-- Symbol und Logo einbetten, damit auch die Oberflaeche (Info-Dialog,
+       Fenstersymbol) das Bild ohne Zusatzdateien zeigen kann. -->
+  <ItemGroup>
+    <EmbeddedResource Include="app.ico" LogicalName="AppIcon.ico" />
+    <EmbeddedResource Include="app.png" LogicalName="AppLogo.png" />
+  </ItemGroup>
+
+  <!-- Das Installer-Projekt liegt im selben Ordner, gehoert aber nicht zur App. -->
+  <ItemGroup>
+    <Compile Remove="installer\**" />
+    <EmbeddedResource Remove="installer\**" />
+    <None Remove="installer\**" />
+  </ItemGroup>
+
+</Project>

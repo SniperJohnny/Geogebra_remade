@@ -1,0 +1,12 @@
+<Project>
+
+  <!-- Eine Stelle fuer die Versionsnummer: Programm und Setup lesen sie hier.
+       Fuer ein Update einfach die Zahl erhoehen und das Setup neu bauen. -->
+  <PropertyGroup>
+    <Version>1.1.0</Version>
+    <Company>Funktionen zeichnen</Company>
+    <Product>Funktionen zeichnen</Product>
+    <Copyright>Funktionen zeichnen</Copyright>
+  </PropertyGroup>
+
+</Project>

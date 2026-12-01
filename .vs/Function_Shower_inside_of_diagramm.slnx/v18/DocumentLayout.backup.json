@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|d:\\devlopment\\csharp\\function_shower_inside_of_diagramm\\function_shower_inside_of_diagramm\\mathexpression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|solutionrelative:function_shower_inside_of_diagramm\\mathexpression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|d:\\devlopment\\csharp\\function_shower_inside_of_diagramm\\function_shower_inside_of_diagramm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|solutionrelative:function_shower_inside_of_diagramm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|d:\\devlopment\\csharp\\function_shower_inside_of_diagramm\\function_shower_inside_of_diagramm\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|solutionrelative:function_shower_inside_of_diagramm\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|d:\\devlopment\\csharp\\function_shower_inside_of_diagramm\\function_shower_inside_of_diagramm\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|solutionrelative:function_shower_inside_of_diagramm\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|d:\\devlopment\\csharp\\function_shower_inside_of_diagramm\\function_shower_inside_of_diagramm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D223BC6-A2EB-43C9-B4DE-94D0A08924DD}|Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm.csproj|solutionrelative:function_shower_inside_of_diagramm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MathExpression.cs",
+              "DocumentMoniker": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\MathExpression.cs",
+              "RelativeDocumentMoniker": "Function_Shower_inside_of_diagramm\\MathExpression.cs",
+              "ToolTip": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\MathExpression.cs",
+              "RelativeToolTip": "Function_Shower_inside_of_diagramm\\MathExpression.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:58:52.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.cs",
+              "RelativeDocumentMoniker": "Function_Shower_inside_of_diagramm\\Form1.cs",
+              "ToolTip": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.cs",
+              "RelativeToolTip": "Function_Shower_inside_of_diagramm\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:34:10.705Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Function_Shower_inside_of_diagramm\\Form1.Designer.cs",
+              "ToolTip": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.Designer.cs",
+              "RelativeToolTip": "Function_Shower_inside_of_diagramm\\Form1.Designer.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAIwAABAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:34:07.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.resx",
+              "RelativeDocumentMoniker": "Function_Shower_inside_of_diagramm\\Form1.resx",
+              "ToolTip": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.resx",
+              "RelativeToolTip": "Function_Shower_inside_of_diagramm\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-01T12:34:04.445Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.cs",
+              "RelativeDocumentMoniker": "Function_Shower_inside_of_diagramm\\Form1.cs",
+              "ToolTip": "D:\\devlopment\\csharp\\Function_Shower_inside_of_diagramm\\Function_Shower_inside_of_diagramm\\Form1.cs [Design]",
+              "RelativeToolTip": "Function_Shower_inside_of_diagramm\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:33:10.993Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
